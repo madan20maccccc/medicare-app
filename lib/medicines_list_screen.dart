@@ -34,7 +34,7 @@ class MedicinesListScreen extends StatefulWidget {
 }
 
 class _MedicinesListScreenState extends State<MedicinesListScreen> {
-  List<MedicinePrescription> _medicines = [];
+  final List<MedicinePrescription> _medicines = [];
   bool _isLoading = false; // General loading for API calls, data loading
   String _errorMessage = '';
   final Dio _dio = Dio(); // Initialize Dio for API calls
@@ -1584,11 +1584,11 @@ extension MedicinePrescriptionFieldHelpers on MedicinePrescription {
 
   void setField(String fieldName, String value) {
     switch (fieldName) {
-      case 'name': this.name = value; break;
-      case 'dosage': this.dosage = value; break;
-      case 'duration': this.duration = value; break;
-      case 'frequency': this.frequency = value; break;
-      case 'timing': this.timing = value; break;
+      case 'name': name = value; break;
+      case 'dosage': dosage = value; break;
+      case 'duration': duration = value; break;
+      case 'frequency': frequency = value; break;
+      case 'timing': timing = value; break;
     }
   }
 }

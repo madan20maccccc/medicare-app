@@ -175,7 +175,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          Icon(Icons.error_outline, color: Colors.red, size: 60),
+                          const Icon(Icons.error_outline, color: Colors.red, size: 60),
                           const SizedBox(height: 20),
                           Text(
                             _errorMessage,
@@ -264,8 +264,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                               style: TextStyle(fontSize: 18),
                             ),
                             style: ElevatedButton.styleFrom(
-                              backgroundColor: Theme.of(context).elevatedButtonTheme.style?.backgroundColor?.resolve(MaterialState.values.toSet()),
-                              foregroundColor: Theme.of(context).elevatedButtonTheme.style?.foregroundColor?.resolve(MaterialState.values.toSet()),
+                              backgroundColor: Theme.of(context).elevatedButtonTheme.style?.backgroundColor?.resolve(WidgetState.values.toSet()),
+                              foregroundColor: Theme.of(context).elevatedButtonTheme.style?.foregroundColor?.resolve(WidgetState.values.toSet()),
                               padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 12),
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(30),

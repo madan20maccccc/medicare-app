@@ -988,7 +988,7 @@ class _PatientDetailsFormScreenState extends State<PatientDetailsFormScreen> {
                             child: Column(
                               mainAxisAlignment: MainAxisAlignment.center,
                               children: [
-                                Icon(Icons.check_circle_outline, size: 80, color: Colors.green),
+                                const Icon(Icons.check_circle_outline, size: 80, color: Colors.green),
                                 const SizedBox(height: 20),
                                 Text(
                                   'Patient Details Saved!',

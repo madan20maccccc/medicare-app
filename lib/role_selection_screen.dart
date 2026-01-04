@@ -56,8 +56,8 @@ class RoleSelectionScreen extends StatelessWidget {
                     style: TextStyle(fontSize: 20),
                   ),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: currentTheme.elevatedButtonTheme.style?.backgroundColor?.resolve(MaterialState.values.toSet()),
-                    foregroundColor: currentTheme.elevatedButtonTheme.style?.foregroundColor?.resolve(MaterialState.values.toSet()),
+                    backgroundColor: currentTheme.elevatedButtonTheme.style?.backgroundColor?.resolve(WidgetState.values.toSet()),
+                    foregroundColor: currentTheme.elevatedButtonTheme.style?.foregroundColor?.resolve(WidgetState.values.toSet()),
                     padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 15),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(30),
@@ -84,8 +84,8 @@ class RoleSelectionScreen extends StatelessWidget {
                     style: TextStyle(fontSize: 20),
                   ),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: currentTheme.elevatedButtonTheme.style?.backgroundColor?.resolve(MaterialState.values.toSet()),
-                    foregroundColor: currentTheme.elevatedButtonTheme.style?.foregroundColor?.resolve(MaterialState.values.toSet()),
+                    backgroundColor: currentTheme.elevatedButtonTheme.style?.backgroundColor?.resolve(WidgetState.values.toSet()),
+                    foregroundColor: currentTheme.elevatedButtonTheme.style?.foregroundColor?.resolve(WidgetState.values.toSet()),
                     padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 15),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(30),

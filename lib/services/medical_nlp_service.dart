@@ -1,5 +1,5 @@
 // lib/services/medical_nlp_service.dart
-import 'package:collection/collection.dart'; // For more advanced list operations if needed later
+// For more advanced list operations if needed later
 
 /// A conceptual service for performing medical Natural Language Processing (NLP).
 /// In a real application, this would integrate with specialized medical NLP APIs

@@ -186,7 +186,7 @@ class FhirSerializer {
     // This is a highly simplified mock-up for demonstration purposes.
     // In a production environment, this would involve a robust lookup mechanism.
     final String lowerCaseTerm = term.toLowerCase();
-    final String snomedSystem = "http://snomed.info/sct"; // Official SNOMED CT URI
+    const String snomedSystem = "http://snomed.info/sct"; // Official SNOMED CT URI
 
     // --- Mock Mapping for Medications ---
     if (type == 'medication') {

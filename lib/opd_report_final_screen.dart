@@ -8,6 +8,7 @@ import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart'; // For PDF preview and printing
 import 'package:medicare/models/medicine_prescription.dart'; // Import the medicine model
 import 'package:medicare/doctor_home_screen.dart'; // For navigation back to doctor home
+import 'dart:typed_data'; // For Uint8List
 
 // Global variables provided by the Canvas environment
 const String __app_id = String.fromEnvironment('APP_ID', defaultValue: 'default-app-id');
@@ -365,7 +366,7 @@ class _OpdReportFinalScreenState extends State<OpdReportFinalScreen> {
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Icon(Icons.error_outline, color: Colors.red, size: 60),
+                        const Icon(Icons.error_outline, color: Colors.red, size: 60),
                         const SizedBox(height: 20),
                         Text(
                           _errorMessage,

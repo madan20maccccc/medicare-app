@@ -143,8 +143,8 @@ class _PatientHomeScreenState extends State<PatientHomeScreen> {
                   style: TextStyle(fontSize: 20),
                 ),
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: currentTheme.elevatedButtonTheme.style?.backgroundColor?.resolve(MaterialState.values.toSet()) ?? currentTheme.primaryColor,
-                  foregroundColor: currentTheme.elevatedButtonTheme.style?.foregroundColor?.resolve(MaterialState.values.toSet()) ?? currentTheme.colorScheme.onPrimary,
+                  backgroundColor: currentTheme.elevatedButtonTheme.style?.backgroundColor?.resolve(WidgetState.values.toSet()) ?? currentTheme.primaryColor,
+                  foregroundColor: currentTheme.elevatedButtonTheme.style?.foregroundColor?.resolve(WidgetState.values.toSet()) ?? currentTheme.colorScheme.onPrimary,
                   padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 15),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(30),

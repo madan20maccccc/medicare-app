@@ -98,7 +98,7 @@ class SettingsScreen extends StatelessWidget {
                     trailing: Icon(Icons.arrow_forward_ios, size: 18, color: Theme.of(context).iconTheme.color),
                     onTap: () {
                       ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(content: Text('Edit Profile is available from your main profile screen!')),
+                        const SnackBar(content: Text('Edit Profile is available from your main profile screen!')),
                       );
                       // In a real app, you might navigate to a specific edit screen here
                     },
@@ -109,7 +109,7 @@ class SettingsScreen extends StatelessWidget {
                     trailing: Icon(Icons.arrow_forward_ios, size: 18, color: Theme.of(context).iconTheme.color),
                     onTap: () {
                       ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(content: Text('Change Password functionality coming soon!')),
+                        const SnackBar(content: Text('Change Password functionality coming soon!')),
                       );
                     },
                   ),
@@ -140,7 +140,7 @@ class SettingsScreen extends StatelessWidget {
                     value: true, // Example value
                     onChanged: (bool value) {
                       ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(content: Text('Notification settings coming soon!')),
+                        const SnackBar(content: Text('Notification settings coming soon!')),
                       );
                     },
                     activeColor: Theme.of(context).primaryColor,
@@ -150,7 +150,7 @@ class SettingsScreen extends StatelessWidget {
                     value: false, // Example value
                     onChanged: (bool value) {
                       ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(content: Text('Email reminder settings coming soon!')),
+                        const SnackBar(content: Text('Email reminder settings coming soon!')),
                       );
                     },
                     activeColor: Theme.of(context).primaryColor,

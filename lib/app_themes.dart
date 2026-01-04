@@ -7,12 +7,12 @@ class AppThemes {
     primaryColor: Colors.blueAccent,
     hintColor: Colors.cyan,
     scaffoldBackgroundColor: Colors.blueGrey[50],
-    appBarTheme: AppBarTheme(
+    appBarTheme: const AppBarTheme(
       backgroundColor: Colors.blueAccent,
       foregroundColor: Colors.white,
       elevation: 4,
-      iconTheme: const IconThemeData(color: Colors.white),
-      titleTextStyle: const TextStyle(
+      iconTheme: IconThemeData(color: Colors.white),
+      titleTextStyle: TextStyle(
         color: Colors.white,
         fontSize: 20,
         fontWeight: FontWeight.bold,
@@ -143,7 +143,7 @@ class AppThemes {
       bodyLarge: TextStyle(color: Colors.grey[100], fontSize: 16),
       bodyMedium: TextStyle(color: Colors.grey[200], fontSize: 14),
       bodySmall: TextStyle(color: Colors.grey[400], fontSize: 12),
-      titleLarge: TextStyle(
+      titleLarge: const TextStyle(
         color: Colors.white,
         fontWeight: FontWeight.bold,
         fontSize: 28,

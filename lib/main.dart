@@ -51,7 +51,7 @@ void main() async {
     // Ensure Firestore instance is accessible (implicitly initialized by Firebase.initializeApp)
     FirebaseFirestore.instance;
 
-    print('Firebase: App ID: ${__app_id}');
+    print('Firebase: App ID: $__app_id');
     print('Firebase: User ID: ${auth.currentUser?.uid ?? "N/A"}');
     print('Firebase: Initialization successful.');
     print('DEBUG: --- Firebase Initialization End ---');

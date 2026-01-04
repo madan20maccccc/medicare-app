@@ -16,7 +16,7 @@ class MedicinePrescription {
     required this.duration,
     required this.frequency,
     required this.timing,
-  }) : this.id = id ?? const Uuid().v4(); // Generate UUID if not provided
+  }) : id = id ?? const Uuid().v4(); // Generate UUID if not provided
 
   // Factory constructor to create a MedicinePrescription from a JSON map
   factory MedicinePrescription.fromJson(Map<String, dynamic> json) {

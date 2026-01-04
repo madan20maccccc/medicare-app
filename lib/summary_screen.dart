@@ -389,8 +389,8 @@ ${widget.conversationText}
                       style: TextStyle(fontSize: 20),
                     ),
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: currentTheme.elevatedButtonTheme.style?.backgroundColor?.resolve(MaterialState.values.toSet()) ?? currentTheme.primaryColor, // Using theme for this button
-                      foregroundColor: currentTheme.elevatedButtonTheme.style?.foregroundColor?.resolve(MaterialState.values.toSet()) ?? currentTheme.colorScheme.onPrimary, // Using theme for this button
+                      backgroundColor: currentTheme.elevatedButtonTheme.style?.backgroundColor?.resolve(WidgetState.values.toSet()) ?? currentTheme.primaryColor, // Using theme for this button
+                      foregroundColor: currentTheme.elevatedButtonTheme.style?.foregroundColor?.resolve(WidgetState.values.toSet()) ?? currentTheme.colorScheme.onPrimary, // Using theme for this button
                       padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 15),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(30),

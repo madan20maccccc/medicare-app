@@ -176,7 +176,7 @@ class _LanguageVoiceInputScreenState extends State<LanguageVoiceInputScreen> {
 
     final asrServiceId = _findServiceId('asr', _selectedLanguageCode!);
     if (asrServiceId == null) {
-      _errorMessage = 'ASR service not found for selected language (${_selectedLanguageCode}).';
+      _errorMessage = 'ASR service not found for selected language ($_selectedLanguageCode).';
       print('DEBUG: ASR serviceId not found for source: $_selectedLanguageCode');
       return null;
     }
@@ -273,7 +273,7 @@ class _LanguageVoiceInputScreenState extends State<LanguageVoiceInputScreen> {
 
     final translationServiceId = _findServiceId('translation', _selectedLanguageCode!, targetLanguage: 'en');
     if (translationServiceId == null) {
-      _errorMessage = 'Translation service not found for ${_selectedLanguageCode} to English. Please try another language.';
+      _errorMessage = 'Translation service not found for $_selectedLanguageCode to English. Please try another language.';
       print('DEBUG: Translation serviceId not found for source: $_selectedLanguageCode, target: en');
       return null;
     }

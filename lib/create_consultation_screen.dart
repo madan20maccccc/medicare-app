@@ -40,7 +40,7 @@ class _ConsultationWorkflowScreenState extends State<ConsultationWorkflowScreen>
 
   Map<String, dynamic>? _currentPatientData; // Patient details fetched based on ID
 
-  List<String> _selectedMedicines = [];
+  final List<String> _selectedMedicines = [];
   List<String> _availableMedicines = [];
   bool _isLoadingMedicines = true;
   String _saveConsultationMessage = '';
@@ -1016,7 +1016,7 @@ class _ConsultationWorkflowScreenState extends State<ConsultationWorkflowScreen>
                   borderRadius: BorderRadius.circular(30),
                 ),
                 elevation: 5,
-                minimumSize: Size(double.infinity, 60),
+                minimumSize: const Size(double.infinity, 60),
               ),
             ),
             const SizedBox(height: 15),

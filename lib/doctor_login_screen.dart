@@ -319,8 +319,8 @@ class _DoctorLoginScreenState extends State<DoctorLoginScreen> {
                         ElevatedButton(
                           onPressed: _loginDoctor,
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: Theme.of(context).elevatedButtonTheme.style?.backgroundColor?.resolve(MaterialState.values.toSet()),
-                            foregroundColor: Theme.of(context).elevatedButtonTheme.style?.foregroundColor?.resolve(MaterialState.values.toSet()),
+                            backgroundColor: Theme.of(context).elevatedButtonTheme.style?.backgroundColor?.resolve(WidgetState.values.toSet()),
+                            foregroundColor: Theme.of(context).elevatedButtonTheme.style?.foregroundColor?.resolve(WidgetState.values.toSet()),
                             padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 15),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(30),
@@ -373,7 +373,7 @@ class _DoctorLoginScreenState extends State<DoctorLoginScreen> {
                           child: Text(
                             'Don\'t have an account? Create one',
                             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                              color: Theme.of(context).textButtonTheme.style?.foregroundColor?.resolve(MaterialState.values.toSet()),
+                              color: Theme.of(context).textButtonTheme.style?.foregroundColor?.resolve(WidgetState.values.toSet()),
                               decoration: TextDecoration.underline,
                             ),
                           ),
